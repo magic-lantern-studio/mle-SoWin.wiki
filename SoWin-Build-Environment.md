@@ -16,16 +16,16 @@ This section identifies the dependencies for building SoWin.
 The  following environment variables need to be set in order to build and install the SoWin libraries.
 
 ### **COINDIR** Environment Variable
-Set the variable **COINDIR** to reference the directory where the Coin3D SDK has been installed.See the [Coin3D project](https://sourceforge.net/projects/coin3d/) for more information.
+Set the variable **COINDIR** to reference the directory where the Coin3D SDK has been installed. See the [Coin3D project](https://github.com/coin3d/Coin3D) for more information.
 
 ## Download the Source
-The Wizzer Works Coin 3D SoWin source code resides on Sourceforge (https://sourceforge.net/projects/coin3d-sowin/). It is in a Git repository and the following instructions can be used to retrieve the source.
+The Wizzer Works Coin 3D SoWin source code resides on Github (https://github.com/coin3d/Coin3D-SoWin). It is in a Git repository and the following instructions can be used to retrieve the source.
 
 In the Git Bash Window, run:
 
 ~~~~
 cd <workarea>
-git clone git://git.code.sf.net/p/coin3d-sowin/code coin3d-sowin-code
+git clone git@github.com:coin3d/Coin3D-SoWin.git coin3d-sowin-code
 ~~~~
 
 A ***coin3d-sowin-code*** project will be created in the &lt;workarea> directory.
