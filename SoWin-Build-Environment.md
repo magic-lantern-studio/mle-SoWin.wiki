@@ -1,4 +1,3 @@
-# SoWin Build Environment
 The SoWin GUI library is built using Microsoft Visual Studio tools.
 
 ## Table of Contents
