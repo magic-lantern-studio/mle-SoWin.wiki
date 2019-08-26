@@ -18,6 +18,8 @@ This version of SoWin should work independently of Magic Lantern and may be used
 ## Build Environment
 This library is dependent on the [Coin3D](https://github.com/coin3d/Coin3D) project. Please build and install that project prior to building SoWin.
 
-Coin3D-SoWin is built using Microsoft Visual Studio tools. Although earlier Visual Studio projects are provided, currently only the Microsoft Visual Studio 2010 project is being maintained and tested. For information on how to build Coin3D-SoWin,
+Coin3D-SoWin is built using Microsoft Visual Studio tools. Although earlier Visual Studio projects are provided, currently only the Microsoft Visual Studio 2010 project is being maintained and tested.
 
-* see [[SoWin Build Environment]].
+For information on how to build Coin3D-SoWin:
+
+* [[SoWin Build Environment]].
