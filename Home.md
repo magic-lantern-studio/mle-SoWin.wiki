@@ -1,8 +1,8 @@
-# Welcome to Coin3D-SoWin!
+# Welcome to mle-SoWin!
 
-Coin3D-SoWin is a Microsoft Win32 GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. It is API compatible with Open Inventor 2.1.
+mle-SoWin is a Microsoft Win32 GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. mle-SoWin is derived from SoWin v1.5.0 with modifications made to support the WizzerWorks Magic Lantern projects.
 
-Coin3D-SoWin is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
+mle-SoWin is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
 
 ## Coin3D Licensing
 
