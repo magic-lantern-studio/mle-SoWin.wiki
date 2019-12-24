@@ -11,7 +11,7 @@ From 1998 to 2011 Coin3D was developed and maintained by Systems in Motion (SIM)
 The old web site www.coin3d.org has been shut down, and all requests are redirected to the [Bitbucket web site](https://bitbucket.org/Coin3D/coin/wiki/Home).
 
 ## Wizzer Works Offering
-This project was created to provide a working version of SoWin that is compatible with the Wizzer Works Magic Lantern project. The Bitbucket source is currently broken and is not being maintained in a timely fashion.
+This project was created to provide a working version of SoWin that is compatible with the Wizzer Works Magic Lantern project. Future versions of Magic Lantern will target [sowin which is now hosted on Github](https://github.com/coin3d/sowin).
 
 This version of SoWin should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology.  The ***master*** branch is the original source obtained from the Bitbucket web site. The ***magiclantern*** branch contains the modifications made to support Magic Lantern. The modifications are documented at [Coin 3.1.3 Modifications](https://github.com/magic-lantern-studio/mle-documentation/wiki/Coin-3.1.3-Modifications).
 
