@@ -16,7 +16,7 @@ This section identifies the dependencies for building SoWin.
 The  following environment variables need to be set in order to build and install the SoWin libraries.
 
 ### **COINDIR** Environment Variable
-Set the variable **COINDIR** to reference the directory where the Coin3D SDK has been installed. See the [Coin3D project](https://github.com/magic-lantern-studio/Coin3D) for more information.
+Set the variable **COINDIR** to reference the directory where the Coin3D SDK has been installed. See the [Coin3D project](https://github.com/magic-lantern-studio/mle-coin3d) for more information.
 
 ## Download the Source
 The Wizzer Works Coin 3D SoWin source code resides on Github (https://github.com/magic-lantern-studio/mle-SoWin). It is in a Git repository and the following instructions can be used to retrieve the source.
@@ -35,7 +35,7 @@ Note that the master branch contains the source from the original Coin3 SoWin v1
 ## Details
 To build the SoWin libraries using Microsoft Visual Studio 2005, use the following instructions.
 
-1. Open the SoWin Visual Studio solution, ***sowin1.sln***. It can befound under the *build/msvc10* directory. The following figure shows the open solution in the Visual Studio "Solution Explorer" window.
+1. Open the SoWin Visual Studio solution, ***sowin1.sln***. It can be found under the *build/msvc10* directory. The following figure shows the open solution in the Visual Studio "Solution Explorer" window.
 
 [[img src=SoWin-Instructions-Screen1.PNG]]
 
